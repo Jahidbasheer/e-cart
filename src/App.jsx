@@ -10,6 +10,7 @@ import Pnf from './pages/Pnf'
 import Footer from './components/Footer'
 
 
+
 function App() {
 
 
@@ -22,7 +23,7 @@ function App() {
         <Route path='/:id/view' element={<View/>}/>
         <Route path='/*' element={<Pnf/>}/>
      </Routes>
-      {/* <Footer/> */}
+      <Footer/>
     </>
   )
 }
